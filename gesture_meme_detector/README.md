@@ -4,23 +4,14 @@ A real-time webcam application that detects hand gestures and displays a matchin
 
 ---
 
-## 📖 Project Description
+## Project Description
 
 The **Gesture Meme Detector** uses your webcam to detect hand gestures in real time. When you make a specific gesture, the program shows a funny meme image next to the camera feed. It combines **Computer Vision** and **Machine Learning** in a fun, beginner-friendly way.
 
-### Supported Gestures
 
-| Gesture | Meme |
-|---------|------|
-| ✌️ Peace sign (2 fingers up) | Hamster meme |
-| ☝️ Finger near mouth / pointing up near face | Cristiano meme |
-| 🙌 Hands near head (hand raised high) | Sonic meme |
-| 🖐️ Open hand (all 5 fingers up) | Cat meme |
-| ❌ No gesture detected | Default image |
 
----
 
-## 🧠 How It Works
+## How It Works
 
 1. **Webcam Capture**: OpenCV (`cv2.VideoCapture`) captures live video from your webcam.
 2. **Hand Detection**: MediaPipe Hands, a **pre-trained machine learning model** developed by Google, detects **21 hand landmarks** (finger tips, knuckles, wrist, etc.) on your hand.
@@ -54,7 +45,7 @@ This project uses **two types of AI techniques**:
 
 ---
 
-## 🛠️ Installation Steps
+##  Installation Steps
 
 ### 1. Make sure you have Python installed
 
@@ -94,7 +85,7 @@ Make sure the `images/` folder contains these files:
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 python main.py
@@ -107,31 +98,12 @@ python main.py
 
 ---
 
-## 🎤 Short Presentation Script
-
-> "This project is a **Gesture Meme Detector**. It uses **OpenCV** to capture video from the webcam and **MediaPipe Hands**, a **pre-trained machine learning model**, to detect **21 hand landmarks**. After detecting the hand landmarks, **Python rule-based logic** checks the gesture and displays a matching meme image. This project combines **Computer Vision**, **Machine Learning**, and **Python application logic**."
 
 ---
 
-## 📁 Project Structure
 
-```
-gesture_meme_detector/
-│
-├── main.py              # Main application code
-├── requirements.txt     # Python dependencies
-├── README.md            # This file
-└── images/              # Meme images folder
-    ├── hamster.jpg       # Peace sign ✌️ meme
-    ├── cristiano.png     # Finger near mouth meme
-    ├── sonic.jpg         # Hands near head meme
-    ├── cat.jpg           # Open hand 🖐️ meme
-    └── default.jpg       # No gesture detected image
-```
 
----
-
-## 📚 Technologies Used
+##  Technologies Used
 
 - **Python 3** — Programming language
 - **OpenCV** — Computer vision library for webcam and image handling
@@ -140,6 +112,6 @@ gesture_meme_detector/
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Created as a Computer Vision + Machine Learning demonstration project.
